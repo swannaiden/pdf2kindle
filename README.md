@@ -1,4 +1,4 @@
-# kindle-skill
+# pdf2kindle
 
 Send PDFs and articles from your computer to a **Kindle Scribe** over USB, with a
 small, dependency-free Python wrapper around `libmtp` — plus a [Claude Code][cc]
@@ -33,8 +33,8 @@ session.
 ### As a plain CLI
 
 ```bash
-git clone https://github.com/<you>/kindle-skill.git
-cd kindle-skill
+git clone https://github.com/swannaiden/pdf2kindle.git
+cd pdf2kindle
 brew install libmtp           # if you don't have it
 ./kindle.py --help
 ```
@@ -45,7 +45,7 @@ Clone (or symlink) this repo into your skills directory so the skill and its
 script sit together:
 
 ```bash
-git clone https://github.com/<you>/kindle-skill.git ~/.claude/skills/kindle
+git clone https://github.com/swannaiden/pdf2kindle.git ~/.claude/skills/kindle
 ```
 
 Then in Claude Code: *"send ~/Downloads/paper.pdf to my kindle"*, *"add
